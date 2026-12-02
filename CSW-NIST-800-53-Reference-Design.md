@@ -394,11 +394,11 @@ workspace exception register, which doubles as the POA&M input.
 
 ## Related Frameworks
 
-- [ISO/IEC 27001:2022](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/ISO-27001-2022/CSW-ISO27001-Technical-Runbook.md) — the international counterpart for organisations cross-mapping 800-53 to ISO Annex A.
-- [NIST SP 800-207](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/NIST-800-207/CSW-NIST-800-207-Technical-Runbook.md) — the ZTA architectural overlay on top of the 800-53 control catalogue.
-- [NIST SP 800-207A](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/NIST-800-207A/CSW-NIST-800-207A-Technical-Runbook.md) — the logical-component view that operationalises AC, SI, SC families.
-- [FIPS 140](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/FIPS-140/CSW-FIPS-Technical-Runbook.md) — SC-13 cryptographic-protection requirement for the 800-53 baselines.
-- [HIPAA](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/HIPAA/CSW-HIPAA-Technical-Runbook.md) — for healthcare entities that satisfy §164.306 via 800-53 mapping.
+- [ISO/IEC 27001:2022](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/ISO-27001-2022/CSW-ISO27001-Reference-Design.md) — the international counterpart for organisations cross-mapping 800-53 to ISO Annex A.
+- [NIST SP 800-207](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/NIST-800-207/CSW-NIST-800-207-Reference-Design.md) — the ZTA architectural overlay on top of the 800-53 control catalogue.
+- [NIST SP 800-207A](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/NIST-800-207A/CSW-NIST-800-207A-Reference-Design.md) — the logical-component view that operationalises AC, SI, SC families.
+- [FIPS 140](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/FIPS-140/CSW-FIPS-Reference-Design.md) — SC-13 cryptographic-protection requirement for the 800-53 baselines.
+- [HIPAA](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/HIPAA/CSW-HIPAA-Reference-Design.md) — for healthcare entities that satisfy §164.306 via 800-53 mapping.
 
 
 - [UK NCSC CAF v3.2](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/UK-NCSC-CAF/caf-mapping.md) — AC-4 and SC-7 are the reuse path for CAF B5.
@@ -417,4 +417,4 @@ workspace exception register, which doubles as the POA&M input.
 
 ---
 
-*Part of the Cisco Secure Workload compliance reference-design series. Umbrella index: [CSW-Compliance-Mapping](https://github.com/chandrapati/CSW-Compliance-Reference-Designs).*
+*Part of the Cisco Secure Workload compliance reference-design series. Umbrella index: [CSW-Compliance-Reference-Designs](https://github.com/chandrapati/CSW-Compliance-Reference-Designs).*
